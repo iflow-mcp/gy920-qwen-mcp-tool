@@ -1,11 +1,11 @@
 {
-  "name": "@gy920/qwen-mcp-tool",
+  "name": "@iflow-mcp/gy920-qwen-mcp-tool",
   "version": "1.1.4",
   "description": "MCP server for Qwen Code CLI integration",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "qwen-mcp": "dist/index.js"
+    "iflow-mcp-gy920-qwen-mcp-tool": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
